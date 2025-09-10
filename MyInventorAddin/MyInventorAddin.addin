@@ -1,0 +1,10 @@
+<Addin Type="Standard">
+	<ClassId>{44241dee-f62a-4a74-aa1d-a5cd84ec9ce5}</ClassId>
+	<ClientId>{44241dee-f62a-4a74-aa1d-a5cd84ec9ce5}</ClientId>
+	<DisplayName>MyInventorAddin</DisplayName>
+	<Description>Setting up an addin.</Description>
+	<Assembly>MyInventorAddin.dll</Assembly>
+	<SupportedSoftwareVersionGreaterThan>29..</SupportedSoftwareVersionGreaterThan>
+	<LoadAutomatically>1</LoadAutomatically>
+	<FullClassName>MyInventorAddin.StandardAddInServer</FullClassName>
+</Addin>
